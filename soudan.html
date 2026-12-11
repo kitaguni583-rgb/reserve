@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>無料の個別相談（45分）｜天野トウキ</title>
+<title>Claude Code 体験勉強会（AI社員の設定）｜天野トウキ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
      ここだけ書き換えればOK（設定）
      =========================================== */
   const CONFIG = {
-    // TimeRexの「45分」の予約ページのURL（TimeRexで45分の予約の種類を作ったら、ここに入れる）
+    // TimeRexの「Claude Code 体験勉強会（AI社員の設定）」60分の予約ページのURL
     // 例: "https://timerex.net/s/xxxx/yyyy"
     timerexUrl: "https://timerex.net/s/kitaguni583_f838/ebe11e5f"
   };
@@ -47,7 +47,7 @@
   }
   h1{
     font-family:"Shippori Mincho",serif;font-weight:700;
-    font-size:clamp(28px,7vw,40px);line-height:1.45;letter-spacing:.04em;
+    font-size:clamp(22px,6.2vw,36px);line-height:1.45;letter-spacing:.04em;
   }
   h1 .small{display:block;font-size:.5em;color:var(--sub);letter-spacing:.12em;margin-top:6px;font-weight:500}
 
@@ -86,25 +86,25 @@
 <body>
 
 <header class="wrap">
-  <span class="eyebrow">無料の個別相談</span>
-  <h1>個別相談（45分）
+  <span class="eyebrow">無料・Zoom・60分</span>
+  <h1>Claude Code 体験勉強会<br>（AI社員の設定）
     <span class="small">天野トウキ</span>
   </h1>
   <p class="promise">
-    45分で、あなたの仕事を1つ選び、その場で Claude Code にやらせてお見せします。持ち帰るのは、あなた専用の「任せる順番」1枚です。
+    AI社員が100体入ったデータベースをあなたのClaude Codeに入れて、状況や目標に合わせた設定を一緒にします。Claude Codeをすでにインストールしている方向けです
   </p>
 </header>
 
 <main class="wrap">
 
   <section class="card" id="booking">
-    <h2>相談の日時を選ぶ</h2>
+    <h2>参加する日時を選ぶ</h2>
     <p class="note">空いている時間だけが表示されています。</p>
 
     <div id="calendar-slot"></div>
 
     <ul class="info">
-      <li><span>時間</span><span>45分</span></li>
+      <li><span>時間</span><span>60分</span></li>
       <li><span>場所</span><span>Zoom（URLは予約完了メールで届きます）</span></li>
       <li><span>料金</span><span>無料</span></li>
     </ul>
@@ -128,7 +128,7 @@
     s.onload = function(){ try { TimerexCalendar(); } catch(e) {} };
     document.body.appendChild(s);
   } else {
-    slot.innerHTML = '<div class="calendar-empty">ここにTimeRexの予約カレンダーが入ります<br>（45分の予約ページのURLを設定すると表示）</div>';
+    slot.innerHTML = '<div class="calendar-empty">ここにTimeRexの予約カレンダーが入ります<br>（60分の予約ページのURLを設定すると表示）</div>';
   }
 })();
 </script>
